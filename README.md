@@ -4,7 +4,7 @@
 
 An offline desktop app for rounded bubble names: **keychains with a ring** or **stickers without a ring**. Includes **Bagel Fat One Regular**, adjustable rounded geometry, fast fixed previews, interactive 3D, and STL / color 3MF export.
 
-**Status: source beta. No standalone EXE has been published yet.**
+**Windows v1.0.0:** download the portable ZIP from [Releases](https://github.com/music-dj/parametric-bubble-keychain/releases/latest), extract the complete folder, and run **ParametricBubbleKeychain.exe**. No Node.js installation is needed for this version. Keep the supporting files beside the EXE.
 
 ![English editor and keychain mode](docs/app.png)
 

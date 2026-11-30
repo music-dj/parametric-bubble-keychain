@@ -7,7 +7,7 @@ app.whenReady().then(async()=>{
  const settingsFile=verify?path.join(__dirname,'work/test-settings.json'):path.join(app.getPath('userData'),'settings.json');
  const backend=await import('./bubble.mjs'),generate=require('./generation-queue.cjs')(backend.generate);
  const {encodeSTL,encode3MF}=await import('./exporters.mjs');
- const win=new BrowserWindow({title:'Parametric Bubble Keychain — Beta',width:1450,height:980,minWidth:1000,minHeight:720,backgroundColor:'#101820',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:false}});
+ const win=new BrowserWindow({title:'Parametric Bubble Keychain',width:1450,height:980,minWidth:1000,minHeight:720,backgroundColor:'#101820',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:false}});
  win.setMenuBarVisibility(false);win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',e=>e.preventDefault());
  ipcMain.handle('settings-load',()=>store.load(settingsFile));
  ipcMain.handle('settings-save',async(_,input)=>{if(!savedSettings)throw Error('Generate the design before saving settings.');savedSettings=backend.settings({...savedSettings,view:input?.view||savedSettings.view});await store.save(settingsFile,savedSettings);return true;});

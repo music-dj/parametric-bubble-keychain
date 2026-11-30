@@ -1,12 +1,13 @@
 {
   "name": "parametric-bubble-keychain",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "main": "main.cjs",
   "scripts": {
     "test": "node test.mjs",
-    "start": "electron ."
+    "start": "electron .",
+    "build": "node build.cjs"
   },
   "dependencies": {
     "manifold-3d": "3.5.4",
