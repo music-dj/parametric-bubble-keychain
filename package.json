@@ -1,0 +1,27 @@
+{
+  "name": "parametric-bubble-keychain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {
+    "test": "node test.mjs",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "manifold-3d": "3.5.4",
+    "three": "0.187.0",
+    "fflate": "0.8.3",
+    "opentype.js": "2.0.0",
+    "harfbuzzjs": "1.6.4"
+  },
+  "description": "Parametric rounded bubble name keychains and ring-free stickers, with fast previews and STL / color 3MF export.",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "45.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/music-dj/parametric-bubble-keychain.git"
+  }
+}

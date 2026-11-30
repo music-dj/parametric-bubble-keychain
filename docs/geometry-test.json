@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "fastMs": 535.6184999999999,
+  "referenceDimensions": [
+    67.7588997,
+    23.6170196,
+    5.9099102
+  ],
+  "cases": [
+    {
+      "input": {},
+      "ms": 19937.1122,
+      "dimensions": [
+        67.76244546473026,
+        23.621312834322453,
+        5.9
+      ],
+      "closed": true,
+      "connected": true,
+      "colors": [
+        "#F8A4D8",
+        "#FFFFFF"
+      ],
+      "triangles": 941282
+    },
+    {
+      "input": {
+        "text": "Luna",
+        "baseSteps": 12,
+        "reliefSteps": 20
+      },
+      "ms": 1720.7684999999983,
+      "dimensions": [
+        58.66666666418314,
+        23.176669344305992,
+        5.863065021785413
+      ],
+      "closed": true,
+      "connected": true,
+      "colors": [
+        "#F8A4D8",
+        "#FFFFFF"
+      ],
+      "triangles": 83952
+    },
+    {
+      "input": {
+        "text": "Oliver",
+        "ring": false,
+        "baseEdgeRadius": 0,
+        "bubbleRadius": 0,
+        "twoColors": false,
+        "baseSteps": 8,
+        "reliefSteps": 8
+      },
+      "ms": 309.0578999999998,
+      "dimensions": [
+        64.51906309276819,
+        24.199002400040627,
+        2.9000000000000004
+      ],
+      "closed": true,
+      "connected": true,
+      "colors": [
+        "#F8A4D8"
+      ],
+      "triangles": 11208
+    },
+    {
+      "input": {
+        "text": "I",
+        "ring": false,
+        "bubbleRadius": 3,
+        "baseSteps": 12,
+        "reliefSteps": 20
+      },
+      "ms": 154.36349999999948,
+      "dimensions": [
+        11.688888885080814,
+        23.264751233160496,
+        5.81710976119303
+      ],
+      "closed": true,
+      "connected": true,
+      "colors": [
+        "#F8A4D8",
+        "#FFFFFF"
+      ],
+      "triangles": 9848
+    }
+  ]
+}

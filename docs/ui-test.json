@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "initial": true,
+  "manual": true,
+  "changed": true,
+  "staged": true,
+  "sticker": true,
+  "stickerSaved": true,
+  "keychain": true,
+  "side": true,
+  "top": true,
+  "exported": true,
+  "rotatable": true,
+  "persistence": true,
+  "initialMs": 920.1999999992549,
+  "finalMs": 951,
+  "dimensions": [
+    67.76173929870129,
+    23.620589964091778,
+    5.9
+  ],
+  "fields": [
+    "ring",
+    "text",
+    "fontName",
+    "textSize",
+    "letterSpacing",
+    "padding",
+    "baseThickness",
+    "baseEdgeRadius",
+    "baseSteps",
+    "textRelief",
+    "bubbleRadius",
+    "reliefSteps",
+    "baseColor",
+    "topColor",
+    "twoColors",
+    "ringOuter",
+    "ringInner",
+    "ringX",
+    "ringY"
+  ]
+}

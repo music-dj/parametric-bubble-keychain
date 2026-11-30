@@ -1,0 +1,52 @@
+{
+  "source": "portachiavi_bubble_name_def.3mf",
+  "dimensions": [
+    67.76244546473026,
+    23.621312834322453,
+    5.9
+  ],
+  "slices": [
+    {
+      "z": 0.1,
+      "referenceArea": 1277.3281060705194,
+      "rebuiltArea": 1278.042326320057,
+      "overlap": 0.9994084988153774
+    },
+    {
+      "z": 1,
+      "referenceArea": 1258.660178738416,
+      "rebuiltArea": 1258.3552273633068,
+      "overlap": 0.9996196131701518
+    },
+    {
+      "z": 2,
+      "referenceArea": 1154.1046145941993,
+      "rebuiltArea": 1153.765001446011,
+      "overlap": 0.9980202501469154
+    },
+    {
+      "z": 2.6,
+      "referenceArea": 982.171502729978,
+      "rebuiltArea": 984.3251561441915,
+      "overlap": 0.9911358386306377
+    },
+    {
+      "z": 3,
+      "referenceArea": 554.0573864624497,
+      "rebuiltArea": 554.9819794886334,
+      "overlap": 0.9974189492554297
+    },
+    {
+      "z": 4,
+      "referenceArea": 490.3214958201702,
+      "rebuiltArea": 489.1023749280415,
+      "overlap": 0.9963152684822784
+    },
+    {
+      "z": 5,
+      "referenceArea": 297.4047763956046,
+      "rebuiltArea": 295.1732268987216,
+      "overlap": 0.9904247715238381
+    }
+  ]
+}

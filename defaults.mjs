@@ -1,0 +1,1 @@
+export const defaults={text:'Music',fontName:'Bagel Fat One',textSize:16,letterSpacing:.95,padding:3.5,baseThickness:2.7,baseEdgeRadius:4,baseSteps:100,textRelief:.2,bubbleRadius:3,reliefSteps:200,baseColor:'#F8A4D8',topColor:'#FFFFFF',twoColors:true,ring:true,ringOuter:10,ringInner:4,ringX:-3.5,ringY:9,previewMode:'fast',view:'iso'};
